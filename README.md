@@ -1,12 +1,12 @@
-QUICKMART: RETAIL DATABASE MANAGEMENT AND ANALYSIS USING MYSQL
+**QUICKMART: RETAIL DATABASE MANAGEMENT AND ANALYSIS USING MYSQL**
 
-Project Overview
+**Project Overview**
 
 QuickMart is a retail database management and analysis project developed using MySQL. The project demonstrates how SQL can be used to design relational databases, organise business records, retrieve information, and generate useful business insights.
 
 A sample retail database was created containing employee, product, customer, and sales information. SQL queries were then used to explore the data and answer practical business questions.
 
-Project Objectives
+**Project Objectives**
 
 - Design and create a relational database for a retail business.
 - Create tables with appropriate data types and relationships.
@@ -16,13 +16,13 @@ Project Objectives
 - Analyse sales, employee, customer, and product information.
 - Generate useful answers to business questions.
 
-Tools and Technologies
+**Tools and Technologies**
 
 - MySQL
 - MySQL Workbench
 - Structured Query Language (SQL)
 
-Database Design and Structure
+**Database Design and Structure**
 
 The database, named "QuickMart", contains four relational tables.
 
@@ -76,7 +76,7 @@ Fields:
 
 The Sales table connects the other three tables through their respective IDs, making it possible to analyse related business information.
 
-Sample Data Summary
+**Sample Data Summary**
 
 The database contains 57 sample records across four tables.
 
@@ -87,7 +87,7 @@ Customers| 12
 Sales| 20
 Total| 57
 
-SQL Operations and Techniques
+**SQL Operations and Techniques**
 
 The following SQL concepts and operations were applied:
 
@@ -104,7 +104,7 @@ The following SQL concepts and operations were applied:
 - Date filtering and sorting
 - Relational database design
 
-Business Questions and Findings
+**Business Questions and Findings**
 
 Which products are available in the database?
 
@@ -179,7 +179,7 @@ Groceries| 11
 Fashion| 5
 Total| 39
 
-Key Findings
+**Key Findings**
 
 - A total of 20 sales transactions were recorded.
 - The database contains 15 products across five categories.
@@ -190,7 +190,7 @@ Key Findings
 - James Anderson handled the highest number of transactions, with four sales.
 - Emily Davis had no recorded sales transactions in the sample data.
 
-Business Value
+**Business Value**
 
 The project demonstrates how a properly structured retail database can help businesses:
 
@@ -201,7 +201,7 @@ The project demonstrates how a properly structured retail database can help busi
 - Understand sales distribution across product categories.
 - Support informed business decisions through data analysis.
 
-Conclusion
+**Conclusion**
 
 The QuickMart project provided practical experience in relational database design, SQL querying, and business data analysis.
 
