@@ -1,38 +1,36 @@
 QUICKMART: RETAIL DATABASE MANAGEMENT AND ANALYSIS USING MYSQL
 
-1. Project Overview
+Project Overview
 
-QuickMart is a retail database management and analysis project developed using MySQL. The project demonstrates how SQL can be used to create relational databases, organise business information, manage records, and answer business-related questions.
+QuickMart is a retail database management and analysis project developed using MySQL. The project demonstrates how SQL can be used to design relational databases, organise business records, retrieve information, and generate useful business insights.
 
-A sample retail database was designed and populated with information about employees, products, customers, and sales transactions. SQL queries were then used to retrieve, filter, summarise, and analyse the information.
+A sample retail database was created containing employee, product, customer, and sales information. SQL queries were then used to explore the data and answer practical business questions.
 
-2. Project Objectives
-
-The main objectives of this project were to:
+Project Objectives
 
 - Design and create a relational database for a retail business.
 - Create tables with appropriate data types and relationships.
 - Insert and manage sample business records.
-- Retrieve information using SQL queries.
-- Apply filtering, sorting, and aggregation techniques.
+- Retrieve and filter information using SQL.
+- Apply sorting and aggregate functions.
 - Analyse sales, employee, customer, and product information.
 - Generate useful answers to business questions.
 
-3. Tools and Technologies
+Tools and Technologies
 
 - MySQL
 - MySQL Workbench
 - Structured Query Language (SQL)
 
-4. Database Design and Structure
+Database Design and Structure
 
-A database named "QuickMart" was created with four relational tables.
+The database, named "QuickMart", contains four relational tables.
 
 Employees Table
 
 Stores employee information.
 
-Fields include:
+Fields:
 
 - Employee_ID
 - Employee_Name
@@ -44,7 +42,7 @@ Products Table
 
 Stores information about products available for sale.
 
-Fields include:
+Fields:
 
 - Product_ID
 - Product_Name
@@ -56,7 +54,7 @@ Customers Table
 
 Stores customer information.
 
-Fields include:
+Fields:
 
 - Customer_ID
 - Customer_Name
@@ -65,9 +63,9 @@ Fields include:
 
 Sales Table
 
-Stores information about sales transactions.
+Stores sales transaction information.
 
-Fields include:
+Fields:
 
 - Sale_ID
 - Product_ID
@@ -76,11 +74,11 @@ Fields include:
 - Quantity
 - Sale_Date
 
-The Sales table connects the other three tables through their respective IDs, allowing related business information to be analysed.
+The Sales table connects the other three tables through their respective IDs, making it possible to analyse related business information.
 
-5. Sample Data Summary
+Sample Data Summary
 
-The database contains 57 sample records distributed across four tables.
+The database contains 57 sample records across four tables.
 
 Table| Records
 Employees| 10
@@ -89,7 +87,7 @@ Customers| 12
 Sales| 20
 Total| 57
 
-6. SQL Operations and Techniques
+SQL Operations and Techniques
 
 The following SQL concepts and operations were applied:
 
@@ -106,29 +104,27 @@ The following SQL concepts and operations were applied:
 - Date filtering and sorting
 - Relational database design
 
-7. Business Questions and Findings
+Business Questions and Findings
 
-The following questions were explored using SQL queries.
-
-Question 1: Which products are available in the database?
+Which products are available in the database?
 
 Answer: The database contains 15 products across five categories: Electronics, Appliances, Furniture, Groceries, and Fashion.
 
-Question 2: What are the different product categories?
+What are the different product categories?
 
 Answer:
 
-1. Electronics
-2. Appliances
-3. Furniture
-4. Groceries
-5. Fashion
+- Electronics
+- Appliances
+- Furniture
+- Groceries
+- Fashion
 
-Question 3: Which products cost more than ₦50?
+Which products cost more than ₦50?
 
 Answer: All 15 products meet this condition based on their recorded prices in naira.
 
-Question 4: Which employees work in the Sales department?
+Which employees work in the Sales department?
 
 Answer:
 
@@ -136,15 +132,15 @@ Answer:
 - David Wilson
 - Christopher White
 
-Question 5: How many sales transactions were recorded?
+How many sales transactions were recorded?
 
 Answer: A total of 20 sales transactions were recorded.
 
-Question 6: What is the average price of products?
+What is the average product price?
 
 Answer: The average product price is approximately ₦265,333.33.
 
-Question 7: How many sales transactions were handled by each employee?
+How many sales transactions were handled by each employee?
 
 Answer:
 
@@ -160,7 +156,7 @@ Olivia Thomas| 2
 Christopher White| 2
 Sophia Martin| 2
 
-Question 8: What is the average salary by department?
+What is the average salary by department?
 
 Answer:
 
@@ -171,7 +167,7 @@ IT| ₦255,000
 Human Resources| ₦200,000
 Finance| ₦235,000
 
-Question 9: What is the total quantity sold across product categories?
+What is the total quantity sold across product categories?
 
 Answer:
 
@@ -183,47 +179,41 @@ Groceries| 11
 Fashion| 5
 Total| 39
 
-8. Key Findings
-
-The analysis revealed the following:
+Key Findings
 
 - A total of 20 sales transactions were recorded.
 - The database contains 15 products across five categories.
 - The Sales department has three employees.
-- The IT department has the highest average salary at ₦255,000.
+- IT recorded the highest average departmental salary at ₦255,000.
 - Electronics recorded the highest quantity sold, with 12 units.
 - Groceries followed with 11 units.
 - James Anderson handled the highest number of transactions, with four sales.
 - Emily Davis had no recorded sales transactions in the sample data.
 
-9. Business Value
+Business Value
 
-This project demonstrates how a properly structured retail database can support business operations by:
+The project demonstrates how a properly structured retail database can help businesses:
 
-- Keeping employee, customer, product, and sales information organised.
-- Helping businesses monitor sales activities.
-- Supporting product and inventory record management.
-- Providing information for employee performance assessment.
-- Helping management understand sales distribution across product categories.
-- Supporting informed business decisions through data analysis.
+- Organise employee, customer, product, and sales records.
+- Monitor sales activities.
+- Manage product and inventory information.
+- Review employee sales performance.
+- Understand sales distribution across product categories.
+- Support informed business decisions through data analysis.
 
-10. Project Screenshot
-
-The screenshot below shows the QuickMart SQL project in MySQL Workbench.
-
-"QuickMart SQL Project" (https://github.com/Amity-Git/QuickMart-database-analysis-project/blob/main/Screenshot%202027-01-01%20104609.png)
-
-11. Conclusion
+Conclusion
 
 The QuickMart project provided practical experience in relational database design, SQL querying, and business data analysis.
 
-Through the creation of four connected tables and the execution of different SQL queries, I demonstrated how structured business data can be retrieved and analysed to answer practical business questions.
+By creating four connected tables and executing different SQL queries, I demonstrated how structured business data can be retrieved and analysed to answer practical business questions.
 
 This project strengthened my understanding of MySQL and improved my ability to use SQL for data management and analysis.
 
 Project Category: Data Analytics | SQL | Database Management
 
 Author: Matthew Tommy
+
+
 ## Project Screenshot
 
 ![QuickMart SQL Project](https://github.com/Amity-Git/QuickMart-database-analysis-project/blob/main/Screenshot%202027-01-01%20104609.png)
